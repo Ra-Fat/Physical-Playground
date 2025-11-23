@@ -340,9 +340,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -8205224595203820133, guid: f17fbd182b519e74a81d78abae172b09, type: 3}
+      propertyPath: baseThrowForce
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 34236250941544434, guid: f17fbd182b519e74a81d78abae172b09, type: 3}
       propertyPath: m_Mass
-      value: 25
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 1225617722480490175, guid: f17fbd182b519e74a81d78abae172b09, type: 3}
       propertyPath: m_Material

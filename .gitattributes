@@ -1,0 +1,7 @@
+*.cs linguist-detectable=true
+*.meta linguist-vendored
+*/Library/* linguist-vendored
+*/Temp/* linguist-vendored
+*/Obj/* linguist-vendored
+*/Build/* linguist-vendored
+*/Logs/* linguist-vendored
